@@ -1,6 +1,6 @@
 # Android Activity的启动过程
 
-##前言
+## 前言
 
 **在了解Activity的启动的过程的时候，我们需要先了解下面几个东西是什么，这将更加有助于你深入了解android 活动的启动机制**  
 老司机绕道 
@@ -36,7 +36,7 @@ Android系统启动后，加载的第一个程序，是其他应用程序的入�
 
 
 
-##正文
+## 正文
 
 > Activity作为android 四大组件之一,也是最基本的组件，负责用户的交互的所有功能。Activity的启动过程也并非是一件神秘的事情，接下来就简单的从源码的角度分析一下Activity的启动过程。  
 根Activity一般就是指我们项目中的MainActivity，代表了一个android应用程序，一般也是在一个新的进程中启动起来。在android系统中所有的Activity组件都保存在堆栈中，我们启动一个新的Activity组件就位于上一个Activity的上面，那么我们从桌面（Launcher）打开一个APP的 是一个怎么样的过程呢，如下所示：  
